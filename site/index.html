@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chile Job Market dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Chile Job Market dashboard</h1>
+  <p class="sub">596 tech job postings open on <a href="https://www.getonbrd.com">Get on Board</a> on 11 December 2026,
+    read from its public API. Salaries are the midpoint of the posted range, in US dollars a month (216 postings
+    publish one).</p>
+  <p class="which" id="which"><strong>Browser copy.</strong> Everything on this page is drawn by plain JavaScript
+    in your browser from the same data model and the same measure rules as the Power BI report. The Power BI
+    parts are the files in <code>powerbi/</code> (data model, DAX measures, row-level security roles), built into a
+    .pbix in Power BI Desktop; see "Which parts are Power BI" below.</p>
+</header>
+
+<section class="filters" aria-label="Filters">
+  <label>View as (row-level security)
+    <select id="role">
+      <option value="">No role: all postings</option>
+      <option value="Chile Only">Role Chile Only</option>
+      <option value="Remote Roles Only">Role Remote Roles Only</option>
+      <option value="Country Manager|analyst.chile@example.com">Country Manager, as analyst.chile@example.com</option>
+      <option value="Country Manager|analyst.andes@example.com">Country Manager, as analyst.andes@example.com</option>
+      <option value="Country Manager|analyst.north@example.com">Country Manager, as analyst.north@example.com</option>
+      <option value="Country Manager|nobody@example.com">Country Manager, as nobody@example.com (not in the table)</option>
+    </select>
+  </label>
+  <label>Region <select id="region"><option value="">All</option></select></label>
+  <label>Work mode <select id="mode"><option value="">All</option></select></label>
+  <label>Level <select id="seniority"><option value="">All</option></select></label>
+  <button id="reset" type="button">Clear filters</button>
+</section>
+<p class="viewing" id="viewing"></p>
+
+<section class="cards" id="cards" aria-label="Key numbers"></section>
+
+<section class="grid">
+  <figure class="panel" id="skills-panel">
+    <figcaption>Skills asked for most <span class="m">Postings Requiring Skill, Skill Share %</span></figcaption>
+    <div id="skills"></div>
+  </figure>
+  <figure class="panel">
+    <figcaption>Monthly salary by level <span class="m">Median Salary USD, Salary P25 USD to Salary P75 USD</span></figcaption>
+    <div id="levels"></div>
+  </figure>
+  <figure class="panel">
+    <figcaption>Open postings by publish month <span class="m">Postings, Postings Cumulative</span></figcaption>
+    <div id="months"></div>
+    <p class="note">The data lists postings open on one day, so this shows how old the open postings are, not
+      how many were posted each month.</p>
+  </figure>
+  <figure class="panel">
+    <figcaption>Work mode by region <span class="m">Postings by DimWorkMode[WorkMode]</span></figcaption>
+    <div id="modes"></div>
+  </figure>
+</section>
+
+<section class="panel wide">
+  <h2>Skill salary premium <span class="m">Median Salary With Skill, Salary Premium vs All %</span></h2>
+  <p class="note">Skills with 10 or more salaried postings in view. The premium compares the skill's median salary
+    with the median of every salaried posting in view; it shows a difference, not a cause (senior postings list
+    more skills).</p>
+  <div id="premium"></div>
+</section>
+
+<section class="panel wide">
+  <h2>Which parts are Power BI</h2>
+  <table class="map">
+    <thead><tr><th>Part</th><th>Power BI (files in <code>powerbi/</code>)</th><th>This page</th></tr></thead>
+    <tbody>
+      <tr><td>Data model</td><td>8 tables loaded by Power Query (<code>power_query/*.m</code>), calendar in DAX, 7 single-direction relationships</td><td>The same CSV tables, as <code>data.json</code></td></tr>
+      <tr><td>Measures</td><td>22 DAX measures (<code>measures.dax</code>): CALCULATE with KEEPFILTERS and ALL, CROSSFILTER through a bridge table, RANKX, TOPN, PERCENTILEX.INC, MEDIANX, DATESBETWEEN, DATESINPERIOD</td><td><code>measures.js</code>: the same rules in JavaScript, checked equal to a Python copy on 762 values</td></tr>
+      <tr><td>Row-level security</td><td>3 roles (<code>rls_roles.dax</code>): one dynamic role with USERPRINCIPALNAME() and a security table, two static roles</td><td>The "View as" list filters the rows the same way before any slicer</td></tr>
+      <tr><td>Report</td><td>Built in Power BI Desktop from <code>BUILD_STEPS.md</code>; saved as .pbix and exported to PDF locally (no paid publishing)</td><td>Charts drawn as SVG by <code>app.js</code></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="panel wide" id="pbix">
+  <h2>Power BI Desktop screenshots</h2>
+  <div id="pbix-shots"><p class="note">Not added yet. They are taken after the .pbix is built in Power BI Desktop
+    (BUILD_STEPS.md, step 10), then listed in <code>site/pbix/manifest.json</code>.</p></div>
+</section>
+
+<footer>
+  <p>Data: Get on Board public API, snapshot of 2026-12-11, used for analysis. No personal data; the
+    example.com users in the security table are invented. Code: MIT licence.
+    <a href="https://github.com/LukasCS/chile-job-market-powerbi">Source</a> ·
+    <a href="https://lukascs.github.io/showcase/">Other projects</a></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

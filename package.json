@@ -1,0 +1,6 @@
+{
+  "name": "chile-job-market-powerbi",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/measures.test.mjs" }
+}
