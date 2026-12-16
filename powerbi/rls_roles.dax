@@ -1,0 +1,37 @@
+// Row-level security roles. Create them in Power BI Desktop: Modeling > Manage roles > New, pick the table,
+// switch the editor to "DAX", paste the filter expression. Not run in Power BI yet; jobmarket/reference.py
+// applies the same rules and powerbi/expected_values.csv lists what each role should see.
+//
+// The users in SecurityUserCountry are invented (example.com addresses), not real people.
+
+// ---------------------------------------------------------------- Role: Country Manager (dynamic)
+// One role for every country manager: the signed-in user sees only the countries listed for them in
+// SecurityUserCountry. A user not in the table sees nothing.
+//
+// Table: DimCountry
+[CountryCode]
+    IN CALCULATETABLE (
+        VALUES ( SecurityUserCountry[CountryCode] ),
+        SecurityUserCountry[UserEmail] = USERPRINCIPALNAME ()
+    )
+//
+// Table: SecurityUserCountry   (so nobody can read the other users' rows)
+[UserEmail] = USERPRINCIPALNAME ()
+
+// ---------------------------------------------------------------- Role: Chile Only (static)
+// Table: DimCountry
+[CountryCode] = "CL"
+
+// ---------------------------------------------------------------- Role: Remote Roles Only (static)
+// Table: DimWorkMode
+[WorkMode] = "Remote"
+
+// How the filters travel: DimCountry and DimWorkMode filter FactPosting through one-to-many relationships
+// (single direction), and FactPosting filters BridgePostingSkill. DimSkill and DimCompany are not filtered,
+// so a skill slicer still lists every skill, but every measure counts only the postings the role can see.
+//
+// Testing in Power BI Desktop: Modeling > View as > tick the role (and for Country Manager also
+// "Other user" with one of the example.com addresses). Compare the cards with powerbi/expected_values.csv.
+//
+// Not covered: hiding a column (for example the salary) needs object-level security, which Power BI Desktop
+// cannot edit by itself (it needs an external tool such as Tabular Editor). Not done.

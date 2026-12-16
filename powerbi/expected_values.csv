@@ -1,0 +1,763 @@
+Context,Measure,Visual row,Expected value
+No role,Postings,,596
+No role,Companies Hiring,,151
+No role,Postings With Salary,,216
+No role,Salary Disclosure %,,0.362416
+No role,Median Salary USD,,2500
+No role,Salary P25 USD,,2000
+No role,Salary P75 USD,,3750
+No role,Postings % of All,,1
+No role,Remote Share %,,0.379195
+No role,Postings Published Last 30 Days,,204
+No role,Median Posting Age Days,,56
+No role,Top Skill,,Python
+No role,Postings Requiring Skill,Skill = Python,159
+No role,Skill Share %,Skill = Python,0.266779
+No role,Skill Rank,Skill = Python,1
+No role,Median Salary With Skill,Skill = Python,2650
+No role,Salary Premium vs All %,Skill = Python,0.06
+No role,Postings Requiring Skill,Skill = SQL,137
+No role,Skill Share %,Skill = SQL,0.229866
+No role,Skill Rank,Skill = SQL,2
+No role,Median Salary With Skill,Skill = SQL,2150
+No role,Salary Premium vs All %,Skill = SQL,-0.14
+No role,Postings Requiring Skill,Skill = CI/CD,122
+No role,Skill Share %,Skill = CI/CD,0.204698
+No role,Skill Rank,Skill = CI/CD,3
+No role,Median Salary With Skill,Skill = CI/CD,2850
+No role,Salary Premium vs All %,Skill = CI/CD,0.14
+No role,Postings Requiring Skill,Skill = TypeScript,100
+No role,Skill Share %,Skill = TypeScript,0.167785
+No role,Skill Rank,Skill = TypeScript,4
+No role,Median Salary With Skill,Skill = TypeScript,2750
+No role,Salary Premium vs All %,Skill = TypeScript,0.1
+No role,Postings Requiring Skill,Skill = Git,97
+No role,Skill Share %,Skill = Git,0.162752
+No role,Skill Rank,Skill = Git,5
+No role,Median Salary With Skill,Skill = Git,2200
+No role,Salary Premium vs All %,Skill = Git,-0.12
+No role,Postings Requiring Skill,Skill = React,97
+No role,Skill Share %,Skill = React,0.162752
+No role,Skill Rank,Skill = React,5
+No role,Median Salary With Skill,Skill = React,2750
+No role,Salary Premium vs All %,Skill = React,0.1
+No role,Postings Requiring Skill,Skill = Node.js,83
+No role,Skill Share %,Skill = Node.js,0.139262
+No role,Skill Rank,Skill = Node.js,6
+No role,Median Salary With Skill,Skill = Node.js,2650
+No role,Salary Premium vs All %,Skill = Node.js,0.06
+No role,Postings Requiring Skill,Skill = Docker,74
+No role,Skill Share %,Skill = Docker,0.124161
+No role,Skill Rank,Skill = Docker,7
+No role,Median Salary With Skill,Skill = Docker,2250
+No role,Salary Premium vs All %,Skill = Docker,-0.1
+No role,Postings Requiring Skill,Skill = AWS,70
+No role,Skill Share %,Skill = AWS,0.11745
+No role,Skill Rank,Skill = AWS,8
+No role,Median Salary With Skill,Skill = AWS,2750
+No role,Salary Premium vs All %,Skill = AWS,0.1
+No role,Postings Requiring Skill,Skill = JavaScript,69
+No role,Skill Share %,Skill = JavaScript,0.115772
+No role,Skill Rank,Skill = JavaScript,9
+No role,Median Salary With Skill,Skill = JavaScript,2300
+No role,Salary Premium vs All %,Skill = JavaScript,-0.08
+No role,Postings,Seniority = junior,46
+No role,Median Salary USD,Seniority = junior,1350
+No role,Salary P25 USD,Seniority = junior,837.5
+No role,Salary P75 USD,Seniority = junior,1687.5
+No role,Postings,Seniority = semi senior,259
+No role,Median Salary USD,Seniority = semi senior,2150
+No role,Salary P25 USD,Seniority = semi senior,1750
+No role,Salary P75 USD,Seniority = semi senior,2650
+No role,Postings,Seniority = senior,278
+No role,Median Salary USD,Seniority = senior,3350
+No role,Salary P25 USD,Seniority = senior,2287.5
+No role,Salary P75 USD,Seniority = senior,4000
+No role,Postings,Seniority = lead,12
+No role,Median Salary USD,Seniority = lead,4450
+No role,Salary P25 USD,Seniority = lead,4000
+No role,Salary P75 USD,Seniority = lead,5050
+No role,Postings,Month = 2025-05,1
+No role,Postings Cumulative,Month = 2025-05,1
+No role,Postings,Month = 2025-10,3
+No role,Postings Cumulative,Month = 2025-10,4
+No role,Postings,Month = 2025-11,5
+No role,Postings Cumulative,Month = 2025-11,9
+No role,Postings,Month = 2025-12,2
+No role,Postings Cumulative,Month = 2025-12,11
+No role,Postings,Month = 2026-01,9
+No role,Postings Cumulative,Month = 2026-01,20
+No role,Postings,Month = 2026-02,19
+No role,Postings Cumulative,Month = 2026-02,39
+No role,Postings,Month = 2026-03,17
+No role,Postings Cumulative,Month = 2026-03,56
+No role,Postings,Month = 2026-04,10
+No role,Postings Cumulative,Month = 2026-04,66
+No role,Postings,Month = 2026-05,23
+No role,Postings Cumulative,Month = 2026-05,89
+No role,Postings,Month = 2026-06,12
+No role,Postings Cumulative,Month = 2026-06,101
+No role,Postings,Month = 2026-07,17
+No role,Postings Cumulative,Month = 2026-07,118
+No role,Postings,Month = 2026-08,55
+No role,Postings Cumulative,Month = 2026-08,173
+No role,Postings,Month = 2026-09,74
+No role,Postings Cumulative,Month = 2026-09,247
+No role,Postings,Month = 2026-10,99
+No role,Postings Cumulative,Month = 2026-10,346
+No role,Postings,Month = 2026-11,135
+No role,Postings Cumulative,Month = 2026-11,481
+No role,Postings,Month = 2026-12,115
+No role,Postings Cumulative,Month = 2026-12,596
+Role: Chile Only,Postings,,480
+Role: Chile Only,Companies Hiring,,93
+Role: Chile Only,Postings With Salary,,161
+Role: Chile Only,Salary Disclosure %,,0.335417
+Role: Chile Only,Median Salary USD,,2300
+Role: Chile Only,Salary P25 USD,,1950
+Role: Chile Only,Salary P75 USD,,3150
+Role: Chile Only,Postings % of All,,1
+Role: Chile Only,Remote Share %,,0.297917
+Role: Chile Only,Postings Published Last 30 Days,,155
+Role: Chile Only,Median Posting Age Days,,64
+Role: Chile Only,Top Skill,,Python
+Role: Chile Only,Postings Requiring Skill,Skill = Python,135
+Role: Chile Only,Skill Share %,Skill = Python,0.28125
+Role: Chile Only,Skill Rank,Skill = Python,1
+Role: Chile Only,Median Salary With Skill,Skill = Python,2400
+Role: Chile Only,Salary Premium vs All %,Skill = Python,0.043478
+Role: Chile Only,Postings Requiring Skill,Skill = SQL,114
+Role: Chile Only,Skill Share %,Skill = SQL,0.2375
+Role: Chile Only,Skill Rank,Skill = SQL,2
+Role: Chile Only,Median Salary With Skill,Skill = SQL,2100
+Role: Chile Only,Salary Premium vs All %,Skill = SQL,-0.086957
+Role: Chile Only,Postings Requiring Skill,Skill = CI/CD,103
+Role: Chile Only,Skill Share %,Skill = CI/CD,0.214583
+Role: Chile Only,Skill Rank,Skill = CI/CD,3
+Role: Chile Only,Median Salary With Skill,Skill = CI/CD,2750
+Role: Chile Only,Salary Premium vs All %,Skill = CI/CD,0.195652
+Role: Chile Only,Postings Requiring Skill,Skill = Git,81
+Role: Chile Only,Skill Share %,Skill = Git,0.16875
+Role: Chile Only,Skill Rank,Skill = Git,4
+Role: Chile Only,Median Salary With Skill,Skill = Git,2175
+Role: Chile Only,Salary Premium vs All %,Skill = Git,-0.054348
+Role: Chile Only,Postings Requiring Skill,Skill = TypeScript,79
+Role: Chile Only,Skill Share %,Skill = TypeScript,0.164583
+Role: Chile Only,Skill Rank,Skill = TypeScript,5
+Role: Chile Only,Median Salary With Skill,Skill = TypeScript,2550
+Role: Chile Only,Salary Premium vs All %,Skill = TypeScript,0.108696
+Role: Chile Only,Postings Requiring Skill,Skill = React,78
+Role: Chile Only,Skill Share %,Skill = React,0.1625
+Role: Chile Only,Skill Rank,Skill = React,6
+Role: Chile Only,Median Salary With Skill,Skill = React,2500
+Role: Chile Only,Salary Premium vs All %,Skill = React,0.086957
+Role: Chile Only,Postings Requiring Skill,Skill = Node.js,74
+Role: Chile Only,Skill Share %,Skill = Node.js,0.154167
+Role: Chile Only,Skill Rank,Skill = Node.js,7
+Role: Chile Only,Median Salary With Skill,Skill = Node.js,2650
+Role: Chile Only,Salary Premium vs All %,Skill = Node.js,0.152174
+Role: Chile Only,Postings Requiring Skill,Skill = AWS,67
+Role: Chile Only,Skill Share %,Skill = AWS,0.139583
+Role: Chile Only,Skill Rank,Skill = AWS,8
+Role: Chile Only,Median Salary With Skill,Skill = AWS,2450
+Role: Chile Only,Salary Premium vs All %,Skill = AWS,0.065217
+Role: Chile Only,Postings Requiring Skill,Skill = Docker,64
+Role: Chile Only,Skill Share %,Skill = Docker,0.133333
+Role: Chile Only,Skill Rank,Skill = Docker,9
+Role: Chile Only,Median Salary With Skill,Skill = Docker,2400
+Role: Chile Only,Salary Premium vs All %,Skill = Docker,0.043478
+Role: Chile Only,Postings Requiring Skill,Skill = JavaScript,61
+Role: Chile Only,Skill Share %,Skill = JavaScript,0.127083
+Role: Chile Only,Skill Rank,Skill = JavaScript,10
+Role: Chile Only,Median Salary With Skill,Skill = JavaScript,2300
+Role: Chile Only,Salary Premium vs All %,Skill = JavaScript,0
+Role: Chile Only,Postings,Seniority = junior,42
+Role: Chile Only,Median Salary USD,Seniority = junior,1350
+Role: Chile Only,Salary P25 USD,Seniority = junior,700
+Role: Chile Only,Salary P75 USD,Seniority = junior,1675
+Role: Chile Only,Postings,Seniority = semi senior,225
+Role: Chile Only,Median Salary USD,Seniority = semi senior,2150
+Role: Chile Only,Salary P25 USD,Seniority = semi senior,1850
+Role: Chile Only,Salary P75 USD,Seniority = semi senior,2600
+Role: Chile Only,Postings,Seniority = senior,205
+Role: Chile Only,Median Salary USD,Seniority = senior,2850
+Role: Chile Only,Salary P25 USD,Seniority = senior,2200
+Role: Chile Only,Salary P75 USD,Seniority = senior,3750
+Role: Chile Only,Postings,Seniority = lead,7
+Role: Chile Only,Median Salary USD,Seniority = lead,4750
+Role: Chile Only,Salary P25 USD,Seniority = lead,4212.5
+Role: Chile Only,Salary P75 USD,Seniority = lead,5137.5
+Role: Remote Roles Only,Postings,,226
+Role: Remote Roles Only,Companies Hiring,,82
+Role: Remote Roles Only,Postings With Salary,,83
+Role: Remote Roles Only,Salary Disclosure %,,0.367257
+Role: Remote Roles Only,Median Salary USD,,3500
+Role: Remote Roles Only,Salary P25 USD,,2225
+Role: Remote Roles Only,Salary P75 USD,,4475
+Role: Remote Roles Only,Postings % of All,,1
+Role: Remote Roles Only,Remote Share %,,1
+Role: Remote Roles Only,Postings Published Last 30 Days,,73
+Role: Remote Roles Only,Median Posting Age Days,,63.5
+Role: Remote Roles Only,Top Skill,,Python
+Role: Remote Roles Only,Postings Requiring Skill,Skill = Python,57
+Role: Remote Roles Only,Skill Share %,Skill = Python,0.252212
+Role: Remote Roles Only,Skill Rank,Skill = Python,1
+Role: Remote Roles Only,Median Salary With Skill,Skill = Python,3600
+Role: Remote Roles Only,Salary Premium vs All %,Skill = Python,0.028571
+Role: Remote Roles Only,Postings Requiring Skill,Skill = SQL,49
+Role: Remote Roles Only,Skill Share %,Skill = SQL,0.216814
+Role: Remote Roles Only,Skill Rank,Skill = SQL,2
+Role: Remote Roles Only,Median Salary With Skill,Skill = SQL,2750
+Role: Remote Roles Only,Salary Premium vs All %,Skill = SQL,-0.214286
+Role: Remote Roles Only,Postings Requiring Skill,Skill = CI/CD,47
+Role: Remote Roles Only,Skill Share %,Skill = CI/CD,0.207965
+Role: Remote Roles Only,Skill Rank,Skill = CI/CD,3
+Role: Remote Roles Only,Median Salary With Skill,Skill = CI/CD,3875
+Role: Remote Roles Only,Salary Premium vs All %,Skill = CI/CD,0.107143
+Role: Remote Roles Only,Postings Requiring Skill,Skill = TypeScript,46
+Role: Remote Roles Only,Skill Share %,Skill = TypeScript,0.20354
+Role: Remote Roles Only,Skill Rank,Skill = TypeScript,4
+Role: Remote Roles Only,Median Salary With Skill,Skill = TypeScript,3750
+Role: Remote Roles Only,Salary Premium vs All %,Skill = TypeScript,0.071429
+Role: Remote Roles Only,Postings Requiring Skill,Skill = Node.js,37
+Role: Remote Roles Only,Skill Share %,Skill = Node.js,0.163717
+Role: Remote Roles Only,Skill Rank,Skill = Node.js,5
+Role: Remote Roles Only,Median Salary With Skill,Skill = Node.js,3400
+Role: Remote Roles Only,Salary Premium vs All %,Skill = Node.js,-0.028571
+Role: Remote Roles Only,Postings Requiring Skill,Skill = React,32
+Role: Remote Roles Only,Skill Share %,Skill = React,0.141593
+Role: Remote Roles Only,Skill Rank,Skill = React,6
+Role: Remote Roles Only,Median Salary With Skill,Skill = React,3500
+Role: Remote Roles Only,Salary Premium vs All %,Skill = React,0
+Role: Remote Roles Only,Postings Requiring Skill,Skill = AWS,31
+Role: Remote Roles Only,Skill Share %,Skill = AWS,0.137168
+Role: Remote Roles Only,Skill Rank,Skill = AWS,7
+Role: Remote Roles Only,Median Salary With Skill,Skill = AWS,3300
+Role: Remote Roles Only,Salary Premium vs All %,Skill = AWS,-0.057143
+Role: Remote Roles Only,Postings Requiring Skill,Skill = Git,31
+Role: Remote Roles Only,Skill Share %,Skill = Git,0.137168
+Role: Remote Roles Only,Skill Rank,Skill = Git,7
+Role: Remote Roles Only,Median Salary With Skill,Skill = Git,2500
+Role: Remote Roles Only,Salary Premium vs All %,Skill = Git,-0.285714
+Role: Remote Roles Only,Postings Requiring Skill,Skill = Docker,27
+Role: Remote Roles Only,Skill Share %,Skill = Docker,0.119469
+Role: Remote Roles Only,Skill Rank,Skill = Docker,8
+Role: Remote Roles Only,Median Salary With Skill,Skill = Docker,2400
+Role: Remote Roles Only,Salary Premium vs All %,Skill = Docker,-0.314286
+Role: Remote Roles Only,Postings Requiring Skill,Skill = JavaScript,27
+Role: Remote Roles Only,Skill Share %,Skill = JavaScript,0.119469
+Role: Remote Roles Only,Skill Rank,Skill = JavaScript,8
+Role: Remote Roles Only,Median Salary With Skill,Skill = JavaScript,3000
+Role: Remote Roles Only,Salary Premium vs All %,Skill = JavaScript,-0.142857
+Role: Remote Roles Only,Postings,Seniority = junior,6
+Role: Remote Roles Only,Median Salary USD,Seniority = junior,1250
+Role: Remote Roles Only,Salary P25 USD,Seniority = junior,1062.5
+Role: Remote Roles Only,Salary P75 USD,Seniority = junior,1775
+Role: Remote Roles Only,Postings,Seniority = semi senior,79
+Role: Remote Roles Only,Median Salary USD,Seniority = semi senior,2100
+Role: Remote Roles Only,Salary P25 USD,Seniority = semi senior,1750
+Role: Remote Roles Only,Salary P75 USD,Seniority = semi senior,3000
+Role: Remote Roles Only,Postings,Seniority = senior,133
+Role: Remote Roles Only,Median Salary USD,Seniority = senior,3825
+Role: Remote Roles Only,Salary P25 USD,Seniority = senior,3075
+Role: Remote Roles Only,Salary P75 USD,Seniority = senior,5000
+Role: Remote Roles Only,Postings,Seniority = lead,7
+Role: Remote Roles Only,Median Salary USD,Seniority = lead,4225
+Role: Remote Roles Only,Salary P25 USD,Seniority = lead,4112.5
+Role: Remote Roles Only,Salary P75 USD,Seniority = lead,4337.5
+"Role: Country Manager, user analyst.chile@example.com",Postings,,480
+"Role: Country Manager, user analyst.chile@example.com",Companies Hiring,,93
+"Role: Country Manager, user analyst.chile@example.com",Postings With Salary,,161
+"Role: Country Manager, user analyst.chile@example.com",Salary Disclosure %,,0.335417
+"Role: Country Manager, user analyst.chile@example.com",Median Salary USD,,2300
+"Role: Country Manager, user analyst.chile@example.com",Salary P25 USD,,1950
+"Role: Country Manager, user analyst.chile@example.com",Salary P75 USD,,3150
+"Role: Country Manager, user analyst.chile@example.com",Postings % of All,,1
+"Role: Country Manager, user analyst.chile@example.com",Remote Share %,,0.297917
+"Role: Country Manager, user analyst.chile@example.com",Postings Published Last 30 Days,,155
+"Role: Country Manager, user analyst.chile@example.com",Median Posting Age Days,,64
+"Role: Country Manager, user analyst.chile@example.com",Top Skill,,Python
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = Python,135
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = Python,0.28125
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = Python,1
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = Python,2400
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = Python,0.043478
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = SQL,114
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = SQL,0.2375
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = SQL,2
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = SQL,2100
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = SQL,-0.086957
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = CI/CD,103
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = CI/CD,0.214583
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = CI/CD,3
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = CI/CD,2750
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = CI/CD,0.195652
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = Git,81
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = Git,0.16875
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = Git,4
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = Git,2175
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = Git,-0.054348
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = TypeScript,79
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = TypeScript,0.164583
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = TypeScript,5
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = TypeScript,2550
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = TypeScript,0.108696
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = React,78
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = React,0.1625
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = React,6
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = React,2500
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = React,0.086957
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = Node.js,74
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = Node.js,0.154167
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = Node.js,7
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = Node.js,2650
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = Node.js,0.152174
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = AWS,67
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = AWS,0.139583
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = AWS,8
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = AWS,2450
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = AWS,0.065217
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = Docker,64
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = Docker,0.133333
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = Docker,9
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = Docker,2400
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = Docker,0.043478
+"Role: Country Manager, user analyst.chile@example.com",Postings Requiring Skill,Skill = JavaScript,61
+"Role: Country Manager, user analyst.chile@example.com",Skill Share %,Skill = JavaScript,0.127083
+"Role: Country Manager, user analyst.chile@example.com",Skill Rank,Skill = JavaScript,10
+"Role: Country Manager, user analyst.chile@example.com",Median Salary With Skill,Skill = JavaScript,2300
+"Role: Country Manager, user analyst.chile@example.com",Salary Premium vs All %,Skill = JavaScript,0
+"Role: Country Manager, user analyst.chile@example.com",Postings,Seniority = junior,42
+"Role: Country Manager, user analyst.chile@example.com",Median Salary USD,Seniority = junior,1350
+"Role: Country Manager, user analyst.chile@example.com",Salary P25 USD,Seniority = junior,700
+"Role: Country Manager, user analyst.chile@example.com",Salary P75 USD,Seniority = junior,1675
+"Role: Country Manager, user analyst.chile@example.com",Postings,Seniority = semi senior,225
+"Role: Country Manager, user analyst.chile@example.com",Median Salary USD,Seniority = semi senior,2150
+"Role: Country Manager, user analyst.chile@example.com",Salary P25 USD,Seniority = semi senior,1850
+"Role: Country Manager, user analyst.chile@example.com",Salary P75 USD,Seniority = semi senior,2600
+"Role: Country Manager, user analyst.chile@example.com",Postings,Seniority = senior,205
+"Role: Country Manager, user analyst.chile@example.com",Median Salary USD,Seniority = senior,2850
+"Role: Country Manager, user analyst.chile@example.com",Salary P25 USD,Seniority = senior,2200
+"Role: Country Manager, user analyst.chile@example.com",Salary P75 USD,Seniority = senior,3750
+"Role: Country Manager, user analyst.chile@example.com",Postings,Seniority = lead,7
+"Role: Country Manager, user analyst.chile@example.com",Median Salary USD,Seniority = lead,4750
+"Role: Country Manager, user analyst.chile@example.com",Salary P25 USD,Seniority = lead,4212.5
+"Role: Country Manager, user analyst.chile@example.com",Salary P75 USD,Seniority = lead,5137.5
+"Role: Country Manager, user analyst.andes@example.com",Postings,,24
+"Role: Country Manager, user analyst.andes@example.com",Companies Hiring,,10
+"Role: Country Manager, user analyst.andes@example.com",Postings With Salary,,8
+"Role: Country Manager, user analyst.andes@example.com",Salary Disclosure %,,0.333333
+"Role: Country Manager, user analyst.andes@example.com",Median Salary USD,,1775
+"Role: Country Manager, user analyst.andes@example.com",Salary P25 USD,,1200
+"Role: Country Manager, user analyst.andes@example.com",Salary P75 USD,,2000
+"Role: Country Manager, user analyst.andes@example.com",Postings % of All,,1
+"Role: Country Manager, user analyst.andes@example.com",Remote Share %,,0.208333
+"Role: Country Manager, user analyst.andes@example.com",Postings Published Last 30 Days,,5
+"Role: Country Manager, user analyst.andes@example.com",Median Posting Age Days,,60.5
+"Role: Country Manager, user analyst.andes@example.com",Top Skill,,Kubernetes
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Kubernetes,5
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Kubernetes,0.208333
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Kubernetes,1
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Kubernetes,1050
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Kubernetes,-0.408451
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = SQL,5
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = SQL,0.208333
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = SQL,1
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = SQL,1900
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = SQL,0.070423
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = CI/CD,4
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = CI/CD,0.166667
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = CI/CD,2
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = CI/CD,1400
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = CI/CD,-0.211268
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Docker,4
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Docker,0.166667
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Docker,2
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Docker,1800
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Docker,0.014085
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Git,4
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Git,0.166667
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Git,2
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Git,2000
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Git,0.126761
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Linux,4
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Linux,0.166667
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Linux,2
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Linux,1250
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Linux,-0.295775
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Python,4
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Python,0.166667
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Python,2
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Python,1525
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Python,-0.140845
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Terraform,4
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Terraform,0.166667
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Terraform,2
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Terraform,1500
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Terraform,-0.15493
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = .Net,3
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = .Net,0.125
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = .Net,3
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = .Net,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = .Net,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Postings Requiring Skill,Skill = Angular,3
+"Role: Country Manager, user analyst.andes@example.com",Skill Share %,Skill = Angular,0.125
+"Role: Country Manager, user analyst.andes@example.com",Skill Rank,Skill = Angular,3
+"Role: Country Manager, user analyst.andes@example.com",Median Salary With Skill,Skill = Angular,1800
+"Role: Country Manager, user analyst.andes@example.com",Salary Premium vs All %,Skill = Angular,0.014085
+"Role: Country Manager, user analyst.andes@example.com",Postings,Seniority = junior,1
+"Role: Country Manager, user analyst.andes@example.com",Median Salary USD,Seniority = junior,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Salary P25 USD,Seniority = junior,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Salary P75 USD,Seniority = junior,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Postings,Seniority = semi senior,14
+"Role: Country Manager, user analyst.andes@example.com",Median Salary USD,Seniority = semi senior,1500
+"Role: Country Manager, user analyst.andes@example.com",Salary P25 USD,Seniority = semi senior,1100
+"Role: Country Manager, user analyst.andes@example.com",Salary P75 USD,Seniority = semi senior,1787.5
+"Role: Country Manager, user analyst.andes@example.com",Postings,Seniority = senior,9
+"Role: Country Manager, user analyst.andes@example.com",Median Salary USD,Seniority = senior,2050
+"Role: Country Manager, user analyst.andes@example.com",Salary P25 USD,Seniority = senior,2025
+"Role: Country Manager, user analyst.andes@example.com",Salary P75 USD,Seniority = senior,2075
+"Role: Country Manager, user analyst.andes@example.com",Postings,Seniority = lead,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Median Salary USD,Seniority = lead,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Salary P25 USD,Seniority = lead,(blank)
+"Role: Country Manager, user analyst.andes@example.com",Salary P75 USD,Seniority = lead,(blank)
+"Role: Country Manager, user analyst.north@example.com",Postings,,74
+"Role: Country Manager, user analyst.north@example.com",Companies Hiring,,52
+"Role: Country Manager, user analyst.north@example.com",Postings With Salary,,42
+"Role: Country Manager, user analyst.north@example.com",Salary Disclosure %,,0.567568
+"Role: Country Manager, user analyst.north@example.com",Median Salary USD,,4000
+"Role: Country Manager, user analyst.north@example.com",Salary P25 USD,,2750
+"Role: Country Manager, user analyst.north@example.com",Salary P75 USD,,5000
+"Role: Country Manager, user analyst.north@example.com",Postings % of All,,1
+"Role: Country Manager, user analyst.north@example.com",Remote Share %,,0.918919
+"Role: Country Manager, user analyst.north@example.com",Postings Published Last 30 Days,,37
+"Role: Country Manager, user analyst.north@example.com",Median Posting Age Days,,30
+"Role: Country Manager, user analyst.north@example.com",Top Skill,,Python
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = Python,19
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = Python,0.256757
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = Python,1
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = Python,4000
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = Python,0
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = TypeScript,17
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = TypeScript,0.22973
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = TypeScript,2
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = TypeScript,3750
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = TypeScript,-0.0625
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = SQL,16
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = SQL,0.216216
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = SQL,3
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = SQL,4000
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = SQL,0
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = React,14
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = React,0.189189
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = React,4
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = React,4000
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = React,0
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = PostgreSQL,12
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = PostgreSQL,0.162162
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = PostgreSQL,5
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = PostgreSQL,3500
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = PostgreSQL,-0.125
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = CI/CD,11
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = CI/CD,0.148649
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = CI/CD,6
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = CI/CD,4500
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = CI/CD,0.125
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = Git,11
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = Git,0.148649
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = Git,6
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = Git,2375
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = Git,-0.40625
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = AI Coding Tools,7
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = AI Coding Tools,0.094595
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = AI Coding Tools,7
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = AI Coding Tools,4000
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = AI Coding Tools,0
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = Java,7
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = Java,0.094595
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = Java,7
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = Java,5200
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = Java,0.3
+"Role: Country Manager, user analyst.north@example.com",Postings Requiring Skill,Skill = Node.js,7
+"Role: Country Manager, user analyst.north@example.com",Skill Share %,Skill = Node.js,0.094595
+"Role: Country Manager, user analyst.north@example.com",Skill Rank,Skill = Node.js,7
+"Role: Country Manager, user analyst.north@example.com",Median Salary With Skill,Skill = Node.js,3500
+"Role: Country Manager, user analyst.north@example.com",Salary Premium vs All %,Skill = Node.js,-0.125
+"Role: Country Manager, user analyst.north@example.com",Postings,Seniority = junior,3
+"Role: Country Manager, user analyst.north@example.com",Median Salary USD,Seniority = junior,1350
+"Role: Country Manager, user analyst.north@example.com",Salary P25 USD,Seniority = junior,1075
+"Role: Country Manager, user analyst.north@example.com",Salary P75 USD,Seniority = junior,2200
+"Role: Country Manager, user analyst.north@example.com",Postings,Seniority = semi senior,17
+"Role: Country Manager, user analyst.north@example.com",Median Salary USD,Seniority = semi senior,2750
+"Role: Country Manager, user analyst.north@example.com",Salary P25 USD,Seniority = semi senior,2000
+"Role: Country Manager, user analyst.north@example.com",Salary P75 USD,Seniority = semi senior,3625
+"Role: Country Manager, user analyst.north@example.com",Postings,Seniority = senior,50
+"Role: Country Manager, user analyst.north@example.com",Median Salary USD,Seniority = senior,4500
+"Role: Country Manager, user analyst.north@example.com",Salary P25 USD,Seniority = senior,3500
+"Role: Country Manager, user analyst.north@example.com",Salary P75 USD,Seniority = senior,5000
+"Role: Country Manager, user analyst.north@example.com",Postings,Seniority = lead,4
+"Role: Country Manager, user analyst.north@example.com",Median Salary USD,Seniority = lead,4000
+"Role: Country Manager, user analyst.north@example.com",Salary P25 USD,Seniority = lead,4000
+"Role: Country Manager, user analyst.north@example.com",Salary P75 USD,Seniority = lead,4000
+"Role: Country Manager, user nobody@example.com",Postings,,(blank)
+"Role: Country Manager, user nobody@example.com",Companies Hiring,,(blank)
+"Role: Country Manager, user nobody@example.com",Postings With Salary,,(blank)
+"Role: Country Manager, user nobody@example.com",Salary Disclosure %,,(blank)
+"Role: Country Manager, user nobody@example.com",Median Salary USD,,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P25 USD,,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P75 USD,,(blank)
+"Role: Country Manager, user nobody@example.com",Postings % of All,,(blank)
+"Role: Country Manager, user nobody@example.com",Remote Share %,,(blank)
+"Role: Country Manager, user nobody@example.com",Postings Published Last 30 Days,,(blank)
+"Role: Country Manager, user nobody@example.com",Median Posting Age Days,,(blank)
+"Role: Country Manager, user nobody@example.com",Top Skill,,(blank)
+"Role: Country Manager, user nobody@example.com",Postings,Seniority = junior,(blank)
+"Role: Country Manager, user nobody@example.com",Median Salary USD,Seniority = junior,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P25 USD,Seniority = junior,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P75 USD,Seniority = junior,(blank)
+"Role: Country Manager, user nobody@example.com",Postings,Seniority = semi senior,(blank)
+"Role: Country Manager, user nobody@example.com",Median Salary USD,Seniority = semi senior,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P25 USD,Seniority = semi senior,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P75 USD,Seniority = semi senior,(blank)
+"Role: Country Manager, user nobody@example.com",Postings,Seniority = senior,(blank)
+"Role: Country Manager, user nobody@example.com",Median Salary USD,Seniority = senior,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P25 USD,Seniority = senior,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P75 USD,Seniority = senior,(blank)
+"Role: Country Manager, user nobody@example.com",Postings,Seniority = lead,(blank)
+"Role: Country Manager, user nobody@example.com",Median Salary USD,Seniority = lead,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P25 USD,Seniority = lead,(blank)
+"Role: Country Manager, user nobody@example.com",Salary P75 USD,Seniority = lead,(blank)
+"No role, slicer Seniority = senior",Postings,,278
+"No role, slicer Seniority = senior",Companies Hiring,,91
+"No role, slicer Seniority = senior",Postings With Salary,,112
+"No role, slicer Seniority = senior",Salary Disclosure %,,0.402878
+"No role, slicer Seniority = senior",Median Salary USD,,3350
+"No role, slicer Seniority = senior",Salary P25 USD,,2287.5
+"No role, slicer Seniority = senior",Salary P75 USD,,4000
+"No role, slicer Seniority = senior",Postings % of All,,0.466443
+"No role, slicer Seniority = senior",Remote Share %,,0.478417
+"No role, slicer Seniority = senior",Postings Published Last 30 Days,,118
+"No role, slicer Seniority = senior",Median Posting Age Days,,38.5
+"No role, slicer Seniority = senior",Top Skill,,Python
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = Python,77
+"No role, slicer Seniority = senior",Skill Share %,Skill = Python,0.276978
+"No role, slicer Seniority = senior",Skill Rank,Skill = Python,1
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = Python,3600
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = Python,0.074627
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = CI/CD,65
+"No role, slicer Seniority = senior",Skill Share %,Skill = CI/CD,0.233813
+"No role, slicer Seniority = senior",Skill Rank,Skill = CI/CD,2
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = CI/CD,3625
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = CI/CD,0.08209
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = TypeScript,58
+"No role, slicer Seniority = senior",Skill Share %,Skill = TypeScript,0.208633
+"No role, slicer Seniority = senior",Skill Rank,Skill = TypeScript,3
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = TypeScript,3675
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = TypeScript,0.097015
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = SQL,50
+"No role, slicer Seniority = senior",Skill Share %,Skill = SQL,0.179856
+"No role, slicer Seniority = senior",Skill Rank,Skill = SQL,4
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = SQL,3075
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = SQL,-0.08209
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = React,48
+"No role, slicer Seniority = senior",Skill Share %,Skill = React,0.172662
+"No role, slicer Seniority = senior",Skill Rank,Skill = React,5
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = React,3600
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = React,0.074627
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = AWS,36
+"No role, slicer Seniority = senior",Skill Share %,Skill = AWS,0.129496
+"No role, slicer Seniority = senior",Skill Rank,Skill = AWS,6
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = AWS,3625
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = AWS,0.08209
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = Git,36
+"No role, slicer Seniority = senior",Skill Share %,Skill = Git,0.129496
+"No role, slicer Seniority = senior",Skill Rank,Skill = Git,6
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = Git,2450
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = Git,-0.268657
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = Docker,35
+"No role, slicer Seniority = senior",Skill Share %,Skill = Docker,0.125899
+"No role, slicer Seniority = senior",Skill Rank,Skill = Docker,7
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = Docker,3075
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = Docker,-0.08209
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = Java,35
+"No role, slicer Seniority = senior",Skill Share %,Skill = Java,0.125899
+"No role, slicer Seniority = senior",Skill Rank,Skill = Java,7
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = Java,3025
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = Java,-0.097015
+"No role, slicer Seniority = senior",Postings Requiring Skill,Skill = Node.js,33
+"No role, slicer Seniority = senior",Skill Share %,Skill = Node.js,0.118705
+"No role, slicer Seniority = senior",Skill Rank,Skill = Node.js,8
+"No role, slicer Seniority = senior",Median Salary With Skill,Skill = Node.js,3400
+"No role, slicer Seniority = senior",Salary Premium vs All %,Skill = Node.js,0.014925
+"No role, slicer Seniority = senior",Postings,Seniority = junior,(blank)
+"No role, slicer Seniority = senior",Median Salary USD,Seniority = junior,(blank)
+"No role, slicer Seniority = senior",Salary P25 USD,Seniority = junior,(blank)
+"No role, slicer Seniority = senior",Salary P75 USD,Seniority = junior,(blank)
+"No role, slicer Seniority = senior",Postings,Seniority = semi senior,(blank)
+"No role, slicer Seniority = senior",Median Salary USD,Seniority = semi senior,(blank)
+"No role, slicer Seniority = senior",Salary P25 USD,Seniority = semi senior,(blank)
+"No role, slicer Seniority = senior",Salary P75 USD,Seniority = semi senior,(blank)
+"No role, slicer Seniority = senior",Postings,Seniority = senior,278
+"No role, slicer Seniority = senior",Median Salary USD,Seniority = senior,3350
+"No role, slicer Seniority = senior",Salary P25 USD,Seniority = senior,2287.5
+"No role, slicer Seniority = senior",Salary P75 USD,Seniority = senior,4000
+"No role, slicer Seniority = senior",Postings,Seniority = lead,(blank)
+"No role, slicer Seniority = senior",Median Salary USD,Seniority = lead,(blank)
+"No role, slicer Seniority = senior",Salary P25 USD,Seniority = lead,(blank)
+"No role, slicer Seniority = senior",Salary P75 USD,Seniority = lead,(blank)
+"No role, slicer Work mode = Hybrid",Postings,,306
+"No role, slicer Work mode = Hybrid",Companies Hiring,,69
+"No role, slicer Work mode = Hybrid",Postings With Salary,,100
+"No role, slicer Work mode = Hybrid",Salary Disclosure %,,0.326797
+"No role, slicer Work mode = Hybrid",Median Salary USD,,2350
+"No role, slicer Work mode = Hybrid",Salary P25 USD,,2000
+"No role, slicer Work mode = Hybrid",Salary P75 USD,,2987.5
+"No role, slicer Work mode = Hybrid",Postings % of All,,0.513423
+"No role, slicer Work mode = Hybrid",Remote Share %,,0
+"No role, slicer Work mode = Hybrid",Postings Published Last 30 Days,,103
+"No role, slicer Work mode = Hybrid",Median Posting Age Days,,58
+"No role, slicer Work mode = Hybrid",Top Skill,,Python
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = Python,93
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = Python,0.303922
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = Python,1
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = Python,2250
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = Python,-0.042553
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = SQL,78
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = SQL,0.254902
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = SQL,2
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = SQL,2150
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = SQL,-0.085106
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = CI/CD,69
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = CI/CD,0.22549
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = CI/CD,3
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = CI/CD,2650
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = CI/CD,0.12766
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = Git,60
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = Git,0.196078
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = Git,4
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = Git,2175
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = Git,-0.074468
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = React,58
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = React,0.189542
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = React,5
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = React,2325
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = React,-0.010638
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = TypeScript,47
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = TypeScript,0.153595
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = TypeScript,6
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = TypeScript,2500
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = TypeScript,0.06383
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = Node.js,42
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = Node.js,0.137255
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = Node.js,7
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = Node.js,2400
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = Node.js,0.021277
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = JavaScript,39
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = JavaScript,0.127451
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = JavaScript,8
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = JavaScript,2300
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = JavaScript,-0.021277
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = Docker,38
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = Docker,0.124183
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = Docker,9
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = Docker,2750
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = Docker,0.170213
+"No role, slicer Work mode = Hybrid",Postings Requiring Skill,Skill = AWS,36
+"No role, slicer Work mode = Hybrid",Skill Share %,Skill = AWS,0.117647
+"No role, slicer Work mode = Hybrid",Skill Rank,Skill = AWS,10
+"No role, slicer Work mode = Hybrid",Median Salary With Skill,Skill = AWS,2250
+"No role, slicer Work mode = Hybrid",Salary Premium vs All %,Skill = AWS,-0.042553
+"No role, slicer Work mode = Hybrid",Postings,Seniority = junior,27
+"No role, slicer Work mode = Hybrid",Median Salary USD,Seniority = junior,1650
+"No role, slicer Work mode = Hybrid",Salary P25 USD,Seniority = junior,1250
+"No role, slicer Work mode = Hybrid",Salary P75 USD,Seniority = junior,1850
+"No role, slicer Work mode = Hybrid",Postings,Seniority = semi senior,158
+"No role, slicer Work mode = Hybrid",Median Salary USD,Seniority = semi senior,2200
+"No role, slicer Work mode = Hybrid",Salary P25 USD,Seniority = semi senior,1900
+"No role, slicer Work mode = Hybrid",Salary P75 USD,Seniority = semi senior,2600
+"No role, slicer Work mode = Hybrid",Postings,Seniority = senior,117
+"No role, slicer Work mode = Hybrid",Median Salary USD,Seniority = senior,2850
+"No role, slicer Work mode = Hybrid",Salary P25 USD,Seniority = senior,2250
+"No role, slicer Work mode = Hybrid",Salary P75 USD,Seniority = senior,3750
+"No role, slicer Work mode = Hybrid",Postings,Seniority = lead,4
+"No role, slicer Work mode = Hybrid",Median Salary USD,Seniority = lead,5050
+"No role, slicer Work mode = Hybrid",Salary P25 USD,Seniority = lead,4275
+"No role, slicer Work mode = Hybrid",Salary P75 USD,Seniority = lead,5225
+"Role: Chile Only, slicer Seniority = junior",Postings,,42
+"Role: Chile Only, slicer Seniority = junior",Companies Hiring,,20
+"Role: Chile Only, slicer Seniority = junior",Postings With Salary,,15
+"Role: Chile Only, slicer Seniority = junior",Salary Disclosure %,,0.357143
+"Role: Chile Only, slicer Seniority = junior",Median Salary USD,,1350
+"Role: Chile Only, slicer Seniority = junior",Salary P25 USD,,700
+"Role: Chile Only, slicer Seniority = junior",Salary P75 USD,,1675
+"Role: Chile Only, slicer Seniority = junior",Postings % of All,,0.0875
+"Role: Chile Only, slicer Seniority = junior",Remote Share %,,0.071429
+"Role: Chile Only, slicer Seniority = junior",Postings Published Last 30 Days,,11
+"Role: Chile Only, slicer Seniority = junior",Median Posting Age Days,,68
+"Role: Chile Only, slicer Seniority = junior",Top Skill,,Python
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = Python,14
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = Python,0.333333
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = Python,1
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = Python,1550
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = Python,0.148148
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = SQL,11
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = SQL,0.261905
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = SQL,2
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = SQL,1050
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = SQL,-0.222222
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = Git,9
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = Git,0.214286
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = Git,3
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = Git,1750
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = Git,0.296296
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = Excel,7
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = Excel,0.166667
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = Excel,4
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = Excel,1550
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = Excel,0.148148
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = React,7
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = React,0.166667
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = React,4
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = React,1750
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = React,0.296296
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = Power BI,6
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = Power BI,0.142857
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = Power BI,5
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = Power BI,375
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = Power BI,-0.722222
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = REST API,6
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = REST API,0.142857
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = REST API,5
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = REST API,1300
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = REST API,-0.037037
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = Data Analysis,5
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = Data Analysis,0.119048
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = Data Analysis,6
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = Data Analysis,1350
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = Data Analysis,0
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = JavaScript,5
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = JavaScript,0.119048
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = JavaScript,6
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = JavaScript,2100
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = JavaScript,0.555556
+"Role: Chile Only, slicer Seniority = junior",Postings Requiring Skill,Skill = API Integration,4
+"Role: Chile Only, slicer Seniority = junior",Skill Share %,Skill = API Integration,0.095238
+"Role: Chile Only, slicer Seniority = junior",Skill Rank,Skill = API Integration,7
+"Role: Chile Only, slicer Seniority = junior",Median Salary With Skill,Skill = API Integration,787.5
+"Role: Chile Only, slicer Seniority = junior",Salary Premium vs All %,Skill = API Integration,-0.416667
+"Role: Chile Only, slicer Seniority = junior",Postings,Seniority = junior,42
+"Role: Chile Only, slicer Seniority = junior",Median Salary USD,Seniority = junior,1350
+"Role: Chile Only, slicer Seniority = junior",Salary P25 USD,Seniority = junior,700
+"Role: Chile Only, slicer Seniority = junior",Salary P75 USD,Seniority = junior,1675
+"Role: Chile Only, slicer Seniority = junior",Postings,Seniority = semi senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Median Salary USD,Seniority = semi senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Salary P25 USD,Seniority = semi senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Salary P75 USD,Seniority = semi senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Postings,Seniority = senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Median Salary USD,Seniority = senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Salary P25 USD,Seniority = senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Salary P75 USD,Seniority = senior,(blank)
+"Role: Chile Only, slicer Seniority = junior",Postings,Seniority = lead,(blank)
+"Role: Chile Only, slicer Seniority = junior",Median Salary USD,Seniority = lead,(blank)
+"Role: Chile Only, slicer Seniority = junior",Salary P25 USD,Seniority = lead,(blank)
+"Role: Chile Only, slicer Seniority = junior",Salary P75 USD,Seniority = lead,(blank)

@@ -1,0 +1,135 @@
+// Chile Job Market dashboard: every DAX measure, in the order to create them.
+// Home table for all measures: a measures table named "_Measures" (see BUILD_STEPS.md, step 6).
+// Each measure is written a second time in Python (jobmarket/reference.py), and powerbi/expected_values.csv
+// lists the value each one should show. These DAX texts have not been run in Power BI yet.
+//
+// Format strings: whole numbers "#,0"; salaries "$#,0"; shares "0.0%".
+
+// ---------------------------------------------------------------- counts
+// COUNTROWS returns BLANK (not 0) when no row is left, so empty categories drop out of visuals.
+Postings =
+COUNTROWS ( FactPosting )
+
+Companies Hiring =
+DISTINCTCOUNT ( FactPosting[CompanyKey] )
+
+Postings With Salary =
+CALCULATE ( [Postings], KEEPFILTERS ( FactPosting[HasSalary] = TRUE () ) )
+
+// + 0 so that a context with postings but no published salary shows 0 %, not blank.
+Salary Disclosure % =
+DIVIDE ( [Postings With Salary] + 0, [Postings] )
+
+// ---------------------------------------------------------------- salary (USD a month, midpoint of the posted range)
+// MEDIAN skips blank cells, so postings without a salary are left out.
+Median Salary USD =
+MEDIAN ( FactPosting[SalaryMidUSD] )
+
+Salary P25 USD =
+VAR Salaried =
+    FILTER ( FactPosting, NOT ISBLANK ( FactPosting[SalaryMidUSD] ) )
+RETURN
+    IF ( NOT ISEMPTY ( Salaried ), PERCENTILEX.INC ( Salaried, FactPosting[SalaryMidUSD], 0.25 ) )
+
+Salary P75 USD =
+VAR Salaried =
+    FILTER ( FactPosting, NOT ISBLANK ( FactPosting[SalaryMidUSD] ) )
+RETURN
+    IF ( NOT ISEMPTY ( Salaried ), PERCENTILEX.INC ( Salaried, FactPosting[SalaryMidUSD], 0.75 ) )
+
+// ---------------------------------------------------------------- shares
+// ALL ( FactPosting ) removes every slicer, including those on the dimension tables (expanded table),
+// but never row-level security: a "Chile Only" user gets the share of the Chilean postings.
+Postings % of All =
+DIVIDE ( [Postings], CALCULATE ( [Postings], ALL ( FactPosting ) ) )
+
+// KEEPFILTERS: with the slicer on "Hybrid" this is 0 %, not "remote postings / hybrid postings".
+Remote Share % =
+DIVIDE (
+    CALCULATE ( [Postings], KEEPFILTERS ( DimWorkMode[WorkMode] = "Remote" ) ) + 0,
+    [Postings]
+)
+
+// ---------------------------------------------------------------- time
+// The snapshot is the list of postings open on 11 December 2026, so "last 30 days" counts back from that day.
+Postings Published Last 30 Days =
+VAR SnapshotDate = DATE ( 2026, 12, 11 )
+RETURN
+    CALCULATE (
+        [Postings],
+        DATESBETWEEN ( DimDate[Date], SnapshotDate - 29, SnapshotDate )
+    )
+
+Median Posting Age Days =
+VAR SnapshotDate = DATE ( 2026, 12, 11 )
+RETURN
+    MEDIANX ( FactPosting, DATEDIFF ( FactPosting[PublishedDate], SnapshotDate, DAY ) )
+
+// Running total along the calendar, for the "postings by publish month" line.
+Postings Cumulative =
+CALCULATE (
+    [Postings],
+    FILTER ( ALL ( DimDate[Date] ), DimDate[Date] <= MAX ( DimDate[Date] ) )
+)
+
+Postings Rolling 3 Months =
+CALCULATE (
+    [Postings],
+    DATESINPERIOD ( DimDate[Date], MAX ( DimDate[Date] ), -3, MONTH )
+)
+
+// ---------------------------------------------------------------- skills (many to many through BridgePostingSkill)
+// The relationship BridgePostingSkill -> FactPosting is single direction (FactPosting filters the bridge).
+// CROSSFILTER turns it to both directions only inside these measures, so a skill filter reaches the postings
+// here and nowhere else.
+Postings Requiring Skill =
+CALCULATE (
+    [Postings],
+    CROSSFILTER ( BridgePostingSkill[PostingKey], FactPosting[PostingKey], BOTH )
+)
+
+// In a visual grouped by skill, [Postings] is not filtered by the skill (single direction), so this is
+// "share of the postings in view that ask for this skill".
+Skill Share % =
+DIVIDE ( [Postings Requiring Skill], [Postings] )
+
+Skill Rank =
+IF (
+    HASONEVALUE ( DimSkill[Skill] ) && NOT ISBLANK ( [Postings Requiring Skill] ),
+    RANKX ( ALLSELECTED ( DimSkill[Skill] ), [Postings Requiring Skill], , DESC, DENSE )
+)
+
+Salaried Postings With Skill =
+CALCULATE (
+    [Postings With Salary],
+    CROSSFILTER ( BridgePostingSkill[PostingKey], FactPosting[PostingKey], BOTH )
+)
+
+Median Salary With Skill =
+CALCULATE (
+    [Median Salary USD],
+    CROSSFILTER ( BridgePostingSkill[PostingKey], FactPosting[PostingKey], BOTH )
+)
+
+// Premium of the skill's median over the median of every salaried posting in view.
+Salary Premium vs All % =
+VAR WithSkill = [Median Salary With Skill]
+VAR Overall =
+    CALCULATE ( [Median Salary USD], REMOVEFILTERS ( DimSkill ) )
+RETURN
+    IF ( NOT ISBLANK ( WithSkill ), DIVIDE ( WithSkill - Overall, Overall ) )
+
+// The skill asked for most in view; ties go to the alphabetically first skill (the second sort key makes
+// TOPN return exactly one row).
+Top Skill =
+VAR Best =
+    TOPN ( 1, VALUES ( DimSkill[Skill] ), [Postings Requiring Skill], DESC, DimSkill[Skill], ASC )
+RETURN
+    IF ( NOT ISBLANK ( [Postings] ), CONCATENATEX ( Best, DimSkill[Skill], ", " ) )
+
+// ---------------------------------------------------------------- helpers for the "who am I" card
+Signed In As =
+USERPRINCIPALNAME ()
+
+Countries In View =
+CONCATENATEX ( VALUES ( DimCountry[Country] ), DimCountry[Country], ", ", DimCountry[Country], ASC )

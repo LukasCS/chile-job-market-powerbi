@@ -1,3 +1,3 @@
 # The data scripts use the Python standard library only.
 # Tests and checks:
-pytest==9.0.2
+pytest==9.1.1
