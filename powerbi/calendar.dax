@@ -1,0 +1,12 @@
+// Calculated table: Modeling > New table, paste, then Table tools > Mark as date table (column Date).
+// Covers the oldest posting (May 2025) to the end of the snapshot year.
+DimDate =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2025, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "yyyy-mm" ),
+    "Month Name", FORMAT ( [Date], "mmm yyyy" ),
+    "Year Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+)
+// Sort "Month Name" by "Year Month Sort".
