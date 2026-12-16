@@ -1,0 +1,20 @@
+  {
+    slug: 'chile-job-market-powerbi',
+    row: 40,
+    skill: 'Power BI',
+    name: 'Chile Job Market dashboard',
+    tagline: 'A Power BI report on real Chilean tech postings, with DAX and row-level security.',
+    summary: [
+      '596 real postings open on Get on Board on 11 December 2026 become a star schema with a bridge table for the skills. 22 DAX measures cover counts, salary percentiles, skill ranks, salary premiums and time intelligence; three row-level security roles, one of them dynamic on USERPRINCIPALNAME(), decide which postings each user sees.',
+      'Every measure is also written in Python, which lists the value Power BI should show for 10 filter contexts. The static page rebuilds the dashboard in plain JavaScript and matches all 762 of those values; the page says which parts are Power BI and which are the browser copy.',
+    ],
+    kinds: ['data'],
+    stack: ['Power BI', 'DAX', 'Power Query', 'JavaScript', 'Python', 'Playwright'],
+    live: { url: 'https://lukascs.github.io/chile-job-market-powerbi/', label: 'Open the dashboard', embed: true },
+    checks: ['see_it_run.py: model rebuilt from the raw snapshot, 9 Python tests, the browser measures equal to the Python reference on 762 of 762 values, and the page in Chromium for five roles and slicers; 16 of 16 checks.', 'Power BI Desktop build: not run yet (Windows only); BUILD_STEPS.md compares it with the same expected values.'],
+    shots: [
+      { file: 'dashboard-1', alt: 'The dashboard with no role: six cards, the 15 skills asked for most and the monthly salary by level.' },
+      { file: 'dashboard-3', alt: 'The same dashboard viewed as the Country Manager for Peru, Colombia and Ecuador: 24 postings.' },
+      { file: 'dashboard-4', alt: 'The skill salary premium table and the list of which parts are Power BI and which are the browser copy.' },
+    ],
+  },
