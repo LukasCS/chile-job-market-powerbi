@@ -79,5 +79,6 @@ Write what matched, and any difference, into the README under "Power BI Desktop 
 - Save as `powerbi/ChileJobMarket.pbix`.
 - File > Export > Export to PDF is free and local: save `powerbi/ChileJobMarket.pdf`.
 - Take 1280x800 screenshots of the report page (no role, Chile Only, and Country Manager as
-  analyst.andes@example.com) into `site/pbix/` as `pbix-1.png`, `pbix-2.png`, `pbix-3.png`. The browser page
-  shows them in its "Power BI Desktop screenshots" section as soon as the files exist.
+  analyst.andes@example.com) into `site/pbix/` as `pbix-1.png`, `pbix-2.png`, `pbix-3.png`, and list them in
+  `site/pbix/manifest.json` (`"shots": ["pbix-1.png", "pbix-2.png", "pbix-3.png"]`). The browser page then shows
+  them in its "Power BI Desktop screenshots" section.
