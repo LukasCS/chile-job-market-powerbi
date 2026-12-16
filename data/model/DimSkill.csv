@@ -1,0 +1,982 @@
+SkillKey,Skill
+1,.Net
+2,A/B Testing
+3,ABAP
+4,Acceptance Criteria
+5,Access Control
+6,Access Management
+7,Account Research
+8,Active Directory
+9,Actuarial Science
+10,Adobe Commerce
+11,Advanced Analytics
+12,Advanced Custom Fields
+13,Advanced Excel
+14,Agentic AI
+15,Agile
+16,Agile Methodology
+17,Agile Project Management
+18,Agile Testing
+19,AI Agents
+20,AI Coding Tools
+21,AI Tools
+22,AI-assisted development
+23,Airflow
+24,AIX
+25,Ajax
+26,Algorithm Design
+27,Algorithms
+28,Amazon Athena
+29,Amazon ECS
+30,Amazon QuickSight
+31,Amazon Redshift
+32,Amazon S3
+33,Amazon SQS
+34,Analytical Skills
+35,Analytical Thinking
+36,Android
+37,Android Architecture
+38,Android Jetpack
+39,Angular
+40,Ansible
+41,Apache
+42,Apache Beam
+43,Apache Camel
+44,Apex
+45,API
+46,API Consumption
+47,API Design
+48,API Development
+49,API Gateway
+50,API Integration
+51,API Security
+52,API Testing
+53,API-led Connectivity
+54,Apigee
+55,App Store
+56,Appium
+57,Application Architecture
+58,Application Modernization
+59,Application Security
+60,Applied Statistics
+61,ArchiMate
+62,Architecture Patterns
+63,Argo CD
+64,Artificial Intelligence
+65,ASP.NET Web Forms
+66,Asterisk
+67,Asynchronous Messaging
+68,Athena
+69,Audit
+70,Audit Support
+71,Authentication
+72,Authorization
+73,Automated Testing
+74,Automation
+75,Autonomy
+76,AWS
+77,AWS Athena
+78,AWS Data Services
+79,AWS Glue
+80,AWS IAM
+81,AWS Lake Formation
+82,AWS Lambda
+83,AWS RDS
+84,AWS Security
+85,AWS Serverless
+86,AWS Step Functions
+87,Azure
+88,Azure API Management
+89,Azure CLI
+90,Azure Data Factory
+91,Azure Databricks
+92,Azure DevOps
+93,Azure Functions
+94,Azure Networking
+95,Azure Pipelines
+96,Azure Security
+97,Azure Service Bus
+98,Azure SQL
+99,Azure SQL Database
+100,Azure Synapse
+101,B2B
+102,Back-end Architecture
+103,Backend Development
+104,Backend Services
+105,Background Jobs
+106,Background Processing
+107,Backlog Management
+108,Backtesting
+109,Backup
+110,Backup and Recovery
+111,Bamboo
+112,Banking
+113,Banking Systems
+114,Bash
+115,Bash Scripting
+116,Batch Processing
+117,Bayesian Inference
+118,Behavior Driven Development
+119,BGP
+120,BI Publisher
+121,BIAN
+122,Big Data
+123,Big Data Architecture
+124,BigQuery
+125,Bilingual Spanish-English
+126,Bitbucket
+127,Bizagi
+128,Blazor
+129,Bloc
+130,Bower
+131,BPMN
+132,Browser Compatibility
+133,Budgeting
+134,Bug Documentation
+135,Business Analysis
+136,Business Continuity
+137,Business Intelligence
+138,Business Modeling
+139,Business Planning
+140,Business Process Analysis
+141,Business Rules
+142,C
+143,C#
+144,C++
+145,C4 Model
+146,Capacity Management
+147,Capacity Planning
+148,CDS Views
+149,Change Management
+150,CI/CD
+151,CIS Controls
+152,Cisco Networking
+153,Cisco Switches
+154,Clean Architecture
+155,Clean Code
+156,ClickHouse
+157,Client Communication
+158,Cloud
+159,Cloud Architecture
+160,Cloud Composer
+161,Cloud Computing
+162,Cloud Cost Optimization
+163,Cloud Deployment
+164,Cloud Functions
+165,Cloud Infrastructure
+166,Cloud Integration
+167,Cloud Migration
+168,Cloud Monitoring
+169,Cloud Native
+170,Cloud Native Development
+171,Cloud Networking
+172,Cloud Platforms
+173,Cloud Run
+174,Cloud Security
+175,Cloud Services
+176,Cloud SQL
+177,Cloud Storage
+178,Cluster Architecture
+179,Cluster Management
+180,COBOL
+181,Code Optimization
+182,Code Quality
+183,Code Refactoring
+184,Code Review
+185,Collaboration
+186,Collaboration Tools
+187,Combine
+188,Communication
+189,Commvault
+190,Compliance
+191,Composer
+192,Computer Networks
+193,Computer Science
+194,Computer vision
+195,Configuration Management
+196,Consulting
+197,Containerization
+198,Contentful
+199,Continuous Delivery
+200,Continuous Integration
+201,Contract Management
+202,Control-M
+203,Conversion Funnel
+204,Conversion Rate Optimization
+205,Copilot Studio
+206,Core Data
+207,Core Web Vitals
+208,Coroutines
+209,Cost Control
+210,Cost Optimization
+211,Couchbase
+212,CPA
+213,CQRS
+214,Crisis Management
+215,Critical Thinking
+216,CRM
+217,Cross Browser Testing
+218,Cryptography
+219,CSS
+220,Cucumber
+221,Customer Needs Analysis
+222,Customer Onboarding
+223,Customer Support
+224,Cybersecurity
+225,Cybersecurity Architecture
+226,Cypress
+227,Dapper
+228,Dart
+229,Dashboard Development
+230,Dashboarding
+231,Dashboards
+232,Data Analysis
+233,Data Analytics
+234,Data Architecture
+235,Data Automation
+236,Data Catalog
+237,Data Cleaning
+238,Data Encryption
+239,Data Engineering
+240,Data Extraction
+241,Data governance
+242,Data Ingestion
+243,Data Integration
+244,Data lake
+245,Data Lakehouse
+246,Data Lineage
+247,Data Literacy
+248,Data Management
+249,Data Migration
+250,Data Mining
+251,Data Modeling
+252,Data Monitoring
+253,Data Ops
+254,Data Orchestration
+255,Data Pipeline
+256,Data Presentation
+257,Data Privacy
+258,Data Processing
+259,Data Protection
+260,Data Quality
+261,Data Reconciliation
+262,Data Reporting
+263,Data Science
+264,Data Security
+265,Data Streaming
+266,Data Structures
+267,Data Transformation
+268,Data Validation
+269,Data Visualization
+270,Data Warehouse
+271,Data Warehousing
+272,Database
+273,Database Administration
+274,Database Design
+275,Database Development
+276,Database Management
+277,Database Migration
+278,Database Modeling
+279,Database Optimization
+280,Database Security
+281,Database Systems
+282,Database Tuning
+283,Databricks
+284,Datadog
+285,Dataflow
+286,Dataform
+287,Dataverse
+288,DAX
+289,DB2
+290,DBT
+291,Debugging
+292,Deep Learning
+293,Defect Analysis
+294,Defect Management
+295,Defect Tracking
+296,Delivery Management
+297,Delta Lake
+298,Demand Generation
+299,Dependency Injection
+300,Deployment
+301,Design Patterns
+302,Developer Experience
+303,DevOps
+304,DevOps Practices
+305,DevSecOps
+306,DHCP
+307,Digital Analytics
+308,Digital Forensics
+309,Digital Measurement
+310,Digital Strategy
+311,Digital Tools
+312,Digital Transformation
+313,Dimensional Modeling
+314,Disaster Recovery
+315,Disaster Recovery Planning
+316,Distributed Processing
+317,Distributed Systems
+318,Distributed Teams
+319,Django
+320,Django Rest
+321,DNS
+322,Docker
+323,Docker Compose
+324,Document Processing
+325,Documentation
+326,Domain Modeling
+327,Domain-Driven Design
+328,Drupal
+329,Dynamics 365
+330,DynamoDB
+331,Dynatrace
+332,E-commerce
+333,E-commerce Development
+334,E-commerce Platforms
+335,Eclipse
+336,Econometrics
+337,EDR
+338,Elasticsearch
+339,Elementor
+340,Embeddings
+341,End-to-End Testing
+342,Endpoint Detection and Response
+343,Engineering Leadership
+344,Engineering Management
+345,English
+346,English (C1)
+347,Enterprise Architect
+348,Enterprise Architecture
+349,Entity Framework
+350,Entity Framework Core
+351,ERP Systems
+352,Error Handling
+353,Espresso
+354,Ethical Hacking
+355,ETL
+356,ETL Pipelines
+357,ETL/ELT
+358,Evaluation
+359,Event Tracking
+360,Event-Driven Architecture
+361,Excel
+362,Exchange Online
+363,Express
+364,Facebook Platform
+365,FastAPI
+366,Fastlane
+367,Feature Engineering
+368,Figma
+369,Financial Accounting
+370,Financial Analysis
+371,Financial Modeling
+372,Financial Services
+373,FinOps
+374,Firewall Configuration
+375,Flask
+376,Flutter
+377,Fortinet
+378,Fortinet Firewall
+379,Fraud Detection
+380,Front-end
+381,Front-end Architecture
+382,Frontend Development
+383,Frontend Testing
+384,FTP
+385,Full-stack
+386,Fullstack Development
+387,Functional Analysis
+388,Functional Configuration
+389,Functional QA
+390,Functional Testing
+391,Funnel Analysis
+392,GDPR
+393,Generative AI
+394,Geospatial Data
+395,Gherkin
+396,Gin
+397,Git
+398,Git Flow
+399,Github
+400,GitHub Actions
+401,GitLab
+402,GitLab CI/CD
+403,GitOps
+404,Go
+405,Google Ads
+406,Google Analytics
+407,Google Cloud Platform
+408,Google Cloud Storage
+409,Google Kubernetes Engine
+410,Google Play
+411,Google Sheets
+412,Google Tag Manager
+413,Grafana
+414,Grails
+415,GraphQL
+416,gRPC
+417,Gutenberg
+418,HaProxy
+419,Hardware Support
+420,Headless Architecture
+421,Helm
+422,Hexagonal Architecture
+423,Hibernate
+424,High Availability
+425,HTML
+426,HTML and CSS
+427,HTTP
+428,HubSpot
+429,IBM API Connect
+430,Identity and Access Management
+431,Identity Resolution
+432,IDocs
+433,Image Editing
+434,Impact Analysis
+435,Incident Management
+436,Incident Response
+437,Information Security
+438,Information Technology
+439,Infrastructure
+440,Infrastructure as Code
+441,Infrastructure Automation
+442,Infrastructure Management
+443,Infrastructure Monitoring
+444,Infrastructure Security
+445,Insurance
+446,Integration
+447,Integration Architecture
+448,Integration Patterns
+449,Integration Testing
+450,Internal Audit
+451,Internal Controls
+452,Ionic
+453,iOS
+454,IoT
+455,IP Networking
+456,ISO 22301
+457,ISO 27001
+458,ISO 27002
+459,ISO 31000
+460,ISO/IEC 27001
+461,Issue Management
+462,ISTQB
+463,IT Infrastructure
+464,IT Operations
+465,IT Project Management
+466,IT Service Management
+467,IT Support
+468,IT/OT Integration
+469,ITIL
+470,ITSM
+471,Java
+472,JavaScript
+473,JavaScript Frameworks
+474,JBoss
+475,JBoss EAP
+476,JCL
+477,Jenkins
+478,Jest
+479,Jetpack Compose
+480,Jira
+481,Jmeter
+482,Job Scheduling
+483,JPA
+484,jQuery
+485,JSON
+486,Juniper
+487,JUnit
+488,Jupyter
+489,JWT
+490,Kafka
+491,Kotlin
+492,KPI
+493,KPI Analysis
+494,KPI Development
+495,KPI Management
+496,KPI Monitoring
+497,KPI Reporting
+498,Kubernetes
+499,Lake Formation
+500,LangChain
+501,LangGraph
+502,Laravel
+503,Large Language Models
+504,LDAP
+505,Lead Qualification
+506,Lean Six Sigma
+507,Legacy Code
+508,Liferay
+509,Lightning Components
+510,Lightning Web Components
+511,LINQ
+512,Linux
+513,Linux Administration
+514,LLM API
+515,LLM Integration
+516,Load Testing
+517,LoadRunner
+518,Log Analysis
+519,Logging
+520,Looker
+521,Low-Code Development
+522,Machine Learning
+523,MacOS
+524,Magento 2
+525,Maintainability
+526,Manual Testing
+527,Marketing Cloud
+528,Marketing Tools
+529,Maven
+530,Memory Management
+531,Mentorship
+532,Meta Ads
+533,Metadata Management
+534,Metrics
+535,Microfrontends
+536,Micronaut
+537,Microservices
+538,Microsoft 365
+539,Microsoft Access
+540,Microsoft Dynamics 365
+541,Microsoft Dynamics CRM
+542,Microsoft Fabric
+543,Microsoft Office
+544,Microsoft Power Platform
+545,Microsoft PowerPoint
+546,Microsoft Teams
+547,Microsoft Windows
+548,Microsoft Word
+549,Middleware
+550,MiniTest
+551,MITRE ATT&CK
+552,ML Ops
+553,MLFlow
+554,Mobile Architecture
+555,Mobile development
+556,Mobile Security
+557,Mobile Testing
+558,Mobile UI
+559,Model Deployment
+560,Model Evaluation
+561,Model Monitoring
+562,Model Validation
+563,Modular Architecture
+564,MongoDB
+565,Monitoring
+566,MPLS
+567,Mulesoft
+568,Multi-Tenant Architecture
+569,MVC
+570,MVVM
+571,MySQL
+572,N8n
+573,Native Modules
+574,Natural Language Processing
+575,Navigation
+576,NestJS
+577,Network Administration
+578,Network Architecture
+579,Network Connectivity
+580,Network Implementation
+581,Network Infrastructure
+582,Network Monitoring
+583,Network Security
+584,Network Troubleshooting
+585,Networking
+586,Networking Protocols
+587,Next.js
+588,Nginx
+589,NIST
+590,NIST CSF
+591,NIST Cyber Security Framework
+592,Node.js
+593,Non-Functional Testing
+594,NoSQL
+595,npm
+596,NumPy
+597,Nuxt.js
+598,OAuth
+599,OAuth 2.0
+600,Object-Oriented Programming
+601,Observability
+602,OData
+603,Office 365
+604,Office Suite
+605,OKR
+606,On-Page SEO
+607,OneDrive
+608,OpenAI
+609,OpenAPI
+610,OpenCV
+611,OpenID Connect
+612,Operating Systems
+613,Operational Support
+614,Oracle
+615,Oracle Business Intelligence
+616,Oracle Cloud Infrastructure
+617,Oracle Data Guard
+618,Oracle Database
+619,Oracle Integration Cloud
+620,Oracle RAC
+621,Oracle SCM
+622,Oracle Service Bus
+623,Oracle SOA Suite
+624,Oracle SQL
+625,Oracle WebLogic
+626,Oracle WebLogic Server
+627,OSPF
+628,Outbound Sales
+629,OutSystems
+630,OWASP
+631,OWASP Top 10
+632,Pair Programming
+633,Palo Alto
+634,Pandas
+635,Payment Systems
+636,PCI
+637,Penetration Testing
+638,Performance Monitoring
+639,Performance Optimization
+640,Performance Testing
+641,Performance Tuning
+642,PHP
+643,Pinia
+644,Pipeline Management
+645,PL/SQL
+646,Platform Engineering
+647,Playwright
+648,PMI
+649,PostgreSQL
+650,Postman
+651,Power Apps
+652,Power Automate
+653,Power BI
+654,Power Platform
+655,Power Query
+656,PowerShell
+657,Predictive Analytics
+658,Predictive Modeling
+659,Pricing
+660,Privileged Access Management
+661,Process Analysis
+662,Process Automation
+663,Process Control
+664,Process Design
+665,Process Documentation
+666,Process Improvement
+667,Process Mapping
+668,Process Modeling
+669,Product Analytics
+670,Product Backlog Management
+671,Product Demonstration
+672,Product Design
+673,Product Development
+674,Product Discovery
+675,Product Engineering
+676,Product Management
+677,Production Deployment
+678,Production Management
+679,Production Support
+680,Profitability Analysis
+681,Programming
+682,Programming Languages
+683,Project Coordination
+684,Project Management
+685,Prompt Engineering
+686,Prospecting
+687,Proxmox
+688,Pub/Sub
+689,Pulumi
+690,Pydantic
+691,Pytest
+692,Python
+693,PyTorch
+694,QA Testing
+695,QA-Automation
+696,Quality Assurance
+697,Quality Control
+698,Quality Management
+699,Quality Metrics
+700,Quality Standards
+701,Quarkus
+702,Query Optimization
+703,R
+704,RabbitMQ
+705,RAG
+706,RBAC
+707,RDS
+708,React
+709,React Hooks
+710,React Native
+711,React Navigation
+712,Real-Time Data
+713,Red Team
+714,Redis
+715,Redshift
+716,Redux
+717,Redux Toolkit
+718,Regression Testing
+719,Regulatory Compliance
+720,Relational Database
+721,Relational Database Modeling
+722,Release Management
+723,Reporting
+724,Reporting Services
+725,Requirement Elicitation
+726,Requirements Documentation
+727,Requirements Management
+728,Responsive Design
+729,REST API
+730,REST API Design
+731,REST Services
+732,RESTful API
+733,Retail
+734,Retail Processes
+735,Retrieval-Augmented Generation
+736,Retrofit
+737,Reverse Engineering
+738,RFC
+739,Risk Assessment
+740,Risk Management
+741,Risk Modeling
+742,RMAN
+743,Roadmap Management
+744,Role-Based Access Control
+745,Room
+746,Routing Protocols
+747,Rspec
+748,Ruby
+749,Ruby on Rails
+750,SaaS
+751,Sails.js
+752,Sales
+753,Sales Cloud
+754,Salesforce
+755,Salesforce Administration
+756,Salesforce Flows
+757,Salesforce Integration
+758,Salesforce Marketing Cloud
+759,SAML
+760,SAP ABAP
+761,SAP Analytics Cloud
+762,SAP Basis
+763,SAP BusinessObjects
+764,SAP BW
+765,SAP ECC
+766,SAP ERP
+767,SAP FI
+768,SAP Fiori
+769,SAP HANA
+770,SAP Integration
+771,SAP Master Data Governance
+772,SAP NetWeaver
+773,SAP S/4HANA
+774,SAP UI5
+775,SAS
+776,Scalability
+777,Scalable Architecture
+778,Scalable Systems
+779,scikit-learn
+780,Scripting
+781,Scrum
+782,SD-WAN
+783,Secure Coding
+784,Secure Development
+785,Secure SDLC
+786,Security
+787,Security Architecture
+788,Security Auditing
+789,Security Automation
+790,Security Compliance
+791,Security Controls
+792,Security Frameworks
+793,Security Platform Administration
+794,Security Practices
+795,Security Procedures
+796,Security Testing
+797,Selenium
+798,SEO
+799,Server Side Rendering
+800,Serverless
+801,Serverless Architecture
+802,Serverless Computing
+803,Service Architecture
+804,Service Cloud
+805,Service Desk
+806,Service Level Management
+807,Service Management
+808,Service Mesh
+809,ServiceNow
+810,SFTP
+811,SharePoint
+812,Shell Scripting
+813,Shopify
+814,Siebel Core
+815,SIEM
+816,SIP
+817,Site Reliability Engineering
+818,SLA Management
+819,Smoke Testing
+820,Snowflake
+821,SOA
+822,SOAP
+823,SOAP Web Services
+824,SoapUI
+825,SOAR
+826,SOC
+827,Software Architecture
+828,Software Configuration
+829,Software Deployment
+830,Software Development
+831,Software Development Life Cycle
+832,Software Documentation
+833,Software Engineering
+834,Software Quality
+835,Software Security
+836,Software Testing
+837,SOLID
+838,SOLID Principles
+839,Solution Architecture
+840,SonarQube
+841,SOQL
+842,SOX
+843,Spanish
+844,Spark
+845,Spec-Driven Development
+846,Spring
+847,Spring Boot
+848,Spring MVC
+849,SQL
+850,SQL Optimization
+851,SQL Server
+852,SQL Tuning
+853,SQLAlchemy
+854,SSAS
+855,SSRS
+856,Stakeholder Coordination
+857,Stakeholder Management
+858,Stakeholder Requirements
+859,State Management
+860,Statistical Analysis
+861,Statistical Modeling
+862,Statistics
+863,Step Functions
+864,Storage
+865,Storage Management
+866,Storage Systems
+867,Stored Procedures
+868,Strategic Consulting
+869,Stream Processing
+870,Stripe
+871,Structured Cabling
+872,Subscription Management
+873,Supabase
+874,Swagger
+875,Swift
+876,Swift Package Manager
+877,SwiftUI
+878,Sybase
+879,Symfony
+880,System Architecture
+881,System Design
+882,System Integration
+883,Systems Engineering
+884,Tableau
+885,Talend
+886,TCP/IP
+887,Teaching
+888,Team Development
+889,Team Leadership
+890,Team Management
+891,Technical Analysis
+892,Technical Consulting
+893,Technical Debt Management
+894,Technical Documentation
+895,Technical English
+896,Technical Leadership
+897,Technical SEO
+898,Technical Troubleshooting
+899,Technical Validation
+900,Telecommunications
+901,Telephony
+902,TensorFlow
+903,Terraform
+904,Test Automation
+905,Test Case Design
+906,Test Data Management
+907,Test Design
+908,Test Documentation
+909,Test Management
+910,Test Planning
+911,Testing
+912,Ticket Management
+913,Time Series
+914,TLS
+915,TOGAF
+916,Transact-SQL
+917,Troubleshooting
+918,TSQL
+919,TypeORM
+920,TypeScript
+921,UI Kit
+922,UI Testing
+923,Unit Testing
+924,UNIX
+925,Unstructured Data
+926,User Acceptance Testing
+927,User Experience
+928,User Flow
+929,User Stories
+930,User Training
+931,Vector Database
+932,Vector Databases
+933,Veeam
+934,Vendor Evaluation
+935,Vendor Management
+936,Vercel
+937,Version Control
+938,Vertex AI
+939,Virtual Machines
+940,Virtualization
+941,Visio
+942,Visual Basic
+943,Visual Studio .NET
+944,Visual Studio Code
+945,Visualforce
+946,VMware
+947,VMware vSphere
+948,VoIP
+949,VPN
+950,VPS
+951,VTEX
+952,Vue.js
+953,Vuex
+954,Vulnerability Management
+955,Vulnerability Scanning
+956,WAF
+957,Web Accessibility
+958,Web API
+959,Web APIs
+960,Web Application Development
+961,Web Application Security
+962,Web Development
+963,Web Performance
+964,Web Security
+965,Web Services
+966,Web Testing
+967,Webhooks
+968,WebLogic
+969,Wi-Fi
+970,Windows
+971,Windows Server
+972,WordPress
+973,Workflow Automation
+974,Workflow Orchestration
+975,Workshop Facilitation
+976,Written English
+977,WSO2
+978,XHTML
+979,XML
+980,Xray
+981,Zero Trust
